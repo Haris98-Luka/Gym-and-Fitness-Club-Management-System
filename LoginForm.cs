@@ -20,5 +20,33 @@ namespace Gym_and_Fitness_Club_Management_System_1
             InitializeComponent();
             SendMessage(txtUser.Handle, 0x1501, 1, "Enter username");
         }
+
+        private void btnLogin_Click(object sender, EventArgs e)
+        {
+            if (txtUser.Text.Trim().ToLower() == "admin" && txtPass.Text == "admin123")
+            {
+                lblMsg.Text = "";
+                Form1 dashboard = new Form1();
+                dashboard.FormClosed += (s, args) => this.Close();
+                this.Hide();
+                dashboard.Show();
+            }
+            else
+            {
+                lblMsg.Text = "Wrong username or password!";
+                txtPass.Clear();
+                txtPass.Focus();
+            }
+        }
+
+        private void lblClose_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        private void LoginForm_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

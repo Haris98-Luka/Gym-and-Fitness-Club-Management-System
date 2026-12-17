@@ -16,7 +16,7 @@ namespace Gym_and_Fitness_Club_Management_System_1
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Form1());
+            Application.Run(new LoginForm());
         }
     }
 }
