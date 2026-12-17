@@ -52,12 +52,13 @@
             // 
             this.picGoku.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(12)))), ((int)(((byte)(8)))), ((int)(((byte)(14)))));
             this.picGoku.Image = ((System.Drawing.Image)(resources.GetObject("picGoku.Image")));
-            this.picGoku.Location = new System.Drawing.Point(0, 50);
+            this.picGoku.Location = new System.Drawing.Point(0, 0);
             this.picGoku.Name = "picGoku";
-            this.picGoku.Size = new System.Drawing.Size(460, 460);
-            this.picGoku.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.picGoku.Size = new System.Drawing.Size(460, 560);
+            this.picGoku.SizeMode = System.Windows.Forms.PictureBoxSizeMode.CenterImage;
             this.picGoku.TabIndex = 0;
             this.picGoku.TabStop = false;
+            this.picGoku.Click += new System.EventHandler(this.picGoku_Click);
             // 
             // label1
             // 
