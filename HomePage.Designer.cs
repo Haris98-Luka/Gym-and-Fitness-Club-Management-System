@@ -34,8 +34,8 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(HomePage));
             this.label1 = new System.Windows.Forms.Label();
             this.pnlCard1 = new System.Windows.Forms.Panel();
-            this.lblTitle1 = new System.Windows.Forms.Label();
             this.lblValue1 = new System.Windows.Forms.Label();
+            this.lblTitle1 = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
@@ -52,8 +52,8 @@
             this.picDumbbell = new System.Windows.Forms.PictureBox();
             this.lblNoPain = new System.Windows.Forms.Label();
             this.pnlBanner = new System.Windows.Forms.Panel();
-            this.label10 = new System.Windows.Forms.Label();
             this.lblQuote = new System.Windows.Forms.Label();
+            this.label10 = new System.Windows.Forms.Label();
             this.pnlCard1.SuspendLayout();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
@@ -74,6 +74,7 @@
             this.label1.Size = new System.Drawing.Size(392, 45);
             this.label1.TabIndex = 0;
             this.label1.Text = "POWER LEVEL DASHBOARD";
+            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // pnlCard1
             // 
@@ -86,17 +87,6 @@
             this.pnlCard1.Size = new System.Drawing.Size(150, 110);
             this.pnlCard1.TabIndex = 1;
             // 
-            // lblTitle1
-            // 
-            this.lblTitle1.AutoSize = true;
-            this.lblTitle1.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTitle1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(70)))), ((int)(((byte)(60)))));
-            this.lblTitle1.Location = new System.Drawing.Point(10, 14);
-            this.lblTitle1.Name = "lblTitle1";
-            this.lblTitle1.Size = new System.Drawing.Size(103, 15);
-            this.lblTitle1.TabIndex = 0;
-            this.lblTitle1.Text = "TOTAL MEMBERS";
-            // 
             // lblValue1
             // 
             this.lblValue1.AutoSize = true;
@@ -107,6 +97,17 @@
             this.lblValue1.Size = new System.Drawing.Size(31, 36);
             this.lblValue1.TabIndex = 1;
             this.lblValue1.Text = "0";
+            // 
+            // lblTitle1
+            // 
+            this.lblTitle1.AutoSize = true;
+            this.lblTitle1.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTitle1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(70)))), ((int)(((byte)(60)))));
+            this.lblTitle1.Location = new System.Drawing.Point(10, 14);
+            this.lblTitle1.Name = "lblTitle1";
+            this.lblTitle1.Size = new System.Drawing.Size(103, 15);
+            this.lblTitle1.TabIndex = 0;
+            this.lblTitle1.Text = "TOTAL MEMBERS";
             // 
             // panel1
             // 
@@ -287,17 +288,6 @@
             this.pnlBanner.Size = new System.Drawing.Size(830, 90);
             this.pnlBanner.TabIndex = 9;
             // 
-            // label10
-            // 
-            this.label10.AutoSize = true;
-            this.label10.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(235)))), ((int)(((byte)(200)))));
-            this.label10.Location = new System.Drawing.Point(16, 8);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(134, 15);
-            this.label10.TabIndex = 0;
-            this.label10.Text = "TODAY\'S MOTIVATION";
-            // 
             // lblQuote
             // 
             this.lblQuote.Font = new System.Drawing.Font("Impact", 20.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -308,6 +298,17 @@
             this.lblQuote.TabIndex = 1;
             this.lblQuote.Text = "NO PAIN, NO GAIN!";
             this.lblQuote.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label10
+            // 
+            this.label10.AutoSize = true;
+            this.label10.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label10.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(235)))), ((int)(((byte)(200)))));
+            this.label10.Location = new System.Drawing.Point(16, 8);
+            this.label10.Name = "label10";
+            this.label10.Size = new System.Drawing.Size(134, 15);
+            this.label10.TabIndex = 0;
+            this.label10.Text = "TODAY\'S MOTIVATION";
             // 
             // HomePage
             // 
