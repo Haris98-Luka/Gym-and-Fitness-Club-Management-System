@@ -42,6 +42,7 @@ namespace Gym_and_Fitness_Club_Management_System_1
             timerQuote.Interval = 3500;
             timerQuote.Tick += timerQuote_Tick;
             timerQuote.Start();
+            new AutoZoom(this);
         }
 
         private void timerQuote_Tick(object sender, EventArgs e)

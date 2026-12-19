@@ -188,9 +188,9 @@
             this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(110)))), ((int)(((byte)(120)))));
             this.label6.Location = new System.Drawing.Point(510, 520);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(187, 15);
+            this.label6.Size = new System.Drawing.Size(168, 15);
             this.label6.TabIndex = 10;
-            this.label6.Text = "Default login:  admin  /  admin123";
+            this.label6.Text = " login hint:  MHN  /  admin123";
             // 
             // lblClose
             // 

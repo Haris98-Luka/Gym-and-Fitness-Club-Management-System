@@ -46,7 +46,7 @@ namespace Gym_and_Fitness_Club_Management_System_1
 
         private void btnLogin_Click(object sender, EventArgs e)
         {
-            if (txtUser.Text.Trim().ToLower() == "admin" && txtPass.Text == "admin123")
+            if (txtUser.Text.Trim().ToLower() == "haris naeem" && txtPass.Text == "haris@123")
             {
                 lblMsg.Text = "";
                 Form1 dashboard = new Form1();

@@ -30,21 +30,24 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             this.panel1 = new System.Windows.Forms.Panel();
+            this.btnClasses = new System.Windows.Forms.Button();
+            this.btnAttendance = new System.Windows.Forms.Button();
+            this.btnEquipment = new System.Windows.Forms.Button();
+            this.btnFees = new System.Windows.Forms.Button();
+            this.btnTrainers = new System.Windows.Forms.Button();
+            this.btnPlans = new System.Windows.Forms.Button();
             this.btnMembers = new System.Windows.Forms.Button();
             this.btnDashboard = new System.Windows.Forms.Button();
             this.label3 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.picLogo = new System.Windows.Forms.PictureBox();
             this.panel2 = new System.Windows.Forms.Panel();
-            this.topBar = new System.Windows.Forms.Label();
-            this.btnPlans = new System.Windows.Forms.Button();
-            this.btnTrainers = new System.Windows.Forms.Button();
-            this.btnFees = new System.Windows.Forms.Button();
-            this.btnEquipment = new System.Windows.Forms.Button();
-            this.btnAttendance = new System.Windows.Forms.Button();
-            this.btnClasses = new System.Windows.Forms.Button();
-            this.contentPanel = new System.Windows.Forms.Panel();
             this.btnClose = new System.Windows.Forms.Button();
+            this.topBar = new System.Windows.Forms.Label();
+            this.contentPanel = new System.Windows.Forms.Panel();
+            this.btnMinimize = new System.Windows.Forms.Button();
+            this.btnMaximize = new System.Windows.Forms.Button();
+            this.btnLogout = new System.Windows.Forms.Button();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.picLogo)).BeginInit();
             this.panel2.SuspendLayout();
@@ -69,6 +72,96 @@
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(230, 690);
             this.panel1.TabIndex = 0;
+            // 
+            // btnClasses
+            // 
+            this.btnClasses.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnClasses.FlatAppearance.BorderSize = 0;
+            this.btnClasses.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnClasses.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnClasses.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(155)))), ((int)(((byte)(165)))));
+            this.btnClasses.Location = new System.Drawing.Point(10, 612);
+            this.btnClasses.Name = "btnClasses";
+            this.btnClasses.Size = new System.Drawing.Size(210, 42);
+            this.btnClasses.TabIndex = 10;
+            this.btnClasses.Text = "CLASSES";
+            this.btnClasses.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnClasses.UseVisualStyleBackColor = true;
+            // 
+            // btnAttendance
+            // 
+            this.btnAttendance.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnAttendance.FlatAppearance.BorderSize = 0;
+            this.btnAttendance.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnAttendance.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnAttendance.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(155)))), ((int)(((byte)(165)))));
+            this.btnAttendance.Location = new System.Drawing.Point(10, 564);
+            this.btnAttendance.Name = "btnAttendance";
+            this.btnAttendance.Size = new System.Drawing.Size(210, 42);
+            this.btnAttendance.TabIndex = 9;
+            this.btnAttendance.Text = "ATTENDANCE";
+            this.btnAttendance.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnAttendance.UseVisualStyleBackColor = true;
+            // 
+            // btnEquipment
+            // 
+            this.btnEquipment.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnEquipment.FlatAppearance.BorderSize = 0;
+            this.btnEquipment.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnEquipment.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnEquipment.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(155)))), ((int)(((byte)(165)))));
+            this.btnEquipment.Location = new System.Drawing.Point(10, 510);
+            this.btnEquipment.Name = "btnEquipment";
+            this.btnEquipment.Size = new System.Drawing.Size(210, 42);
+            this.btnEquipment.TabIndex = 8;
+            this.btnEquipment.Text = "EQUIPMENT";
+            this.btnEquipment.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnEquipment.UseVisualStyleBackColor = true;
+            // 
+            // btnFees
+            // 
+            this.btnFees.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnFees.FlatAppearance.BorderSize = 0;
+            this.btnFees.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnFees.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnFees.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(155)))), ((int)(((byte)(165)))));
+            this.btnFees.Location = new System.Drawing.Point(10, 456);
+            this.btnFees.Name = "btnFees";
+            this.btnFees.Size = new System.Drawing.Size(210, 42);
+            this.btnFees.TabIndex = 7;
+            this.btnFees.Text = "FEES";
+            this.btnFees.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnFees.UseVisualStyleBackColor = true;
+            // 
+            // btnTrainers
+            // 
+            this.btnTrainers.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnTrainers.FlatAppearance.BorderSize = 0;
+            this.btnTrainers.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnTrainers.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnTrainers.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(155)))), ((int)(((byte)(165)))));
+            this.btnTrainers.Location = new System.Drawing.Point(10, 402);
+            this.btnTrainers.Name = "btnTrainers";
+            this.btnTrainers.Size = new System.Drawing.Size(210, 42);
+            this.btnTrainers.TabIndex = 6;
+            this.btnTrainers.Text = "TRAINERS";
+            this.btnTrainers.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnTrainers.UseVisualStyleBackColor = true;
+            // 
+            // btnPlans
+            // 
+            this.btnPlans.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnPlans.FlatAppearance.BorderSize = 0;
+            this.btnPlans.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnPlans.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnPlans.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(155)))), ((int)(((byte)(165)))));
+            this.btnPlans.Location = new System.Drawing.Point(10, 348);
+            this.btnPlans.Name = "btnPlans";
+            this.btnPlans.Size = new System.Drawing.Size(210, 42);
+            this.btnPlans.TabIndex = 5;
+            this.btnPlans.Text = "MEMBERSHIP PLANS";
+            this.btnPlans.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnPlans.UseVisualStyleBackColor = true;
             // 
             // btnMembers
             // 
@@ -138,123 +231,16 @@
             // panel2
             // 
             this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(8)))), ((int)(((byte)(14)))));
-            this.panel2.Controls.Add(this.btnClose);
             this.panel2.Controls.Add(this.topBar);
+            this.panel2.Controls.Add(this.btnLogout);
+            this.panel2.Controls.Add(this.btnMinimize);
+            this.panel2.Controls.Add(this.btnMaximize);
+            this.panel2.Controls.Add(this.btnClose);
             this.panel2.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel2.Location = new System.Drawing.Point(230, 0);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(870, 46);
             this.panel2.TabIndex = 1;
-            // 
-            // topBar
-            // 
-            this.topBar.AutoSize = true;
-            this.topBar.Font = new System.Drawing.Font("Impact", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.topBar.ForeColor = System.Drawing.Color.DarkOrange;
-            this.topBar.Location = new System.Drawing.Point(20, 10);
-            this.topBar.Name = "topBar";
-            this.topBar.Size = new System.Drawing.Size(349, 23);
-            this.topBar.TabIndex = 0;
-            this.topBar.Text = " Gym and Fitness Club Management System";
-            this.topBar.Click += new System.EventHandler(this.label1_Click);
-            // 
-            // btnPlans
-            // 
-            this.btnPlans.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnPlans.FlatAppearance.BorderSize = 0;
-            this.btnPlans.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnPlans.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnPlans.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(155)))), ((int)(((byte)(165)))));
-            this.btnPlans.Location = new System.Drawing.Point(10, 348);
-            this.btnPlans.Name = "btnPlans";
-            this.btnPlans.Size = new System.Drawing.Size(210, 42);
-            this.btnPlans.TabIndex = 5;
-            this.btnPlans.Text = "MEMBERSHIP PLANS";
-            this.btnPlans.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnPlans.UseVisualStyleBackColor = true;
-            // 
-            // btnTrainers
-            // 
-            this.btnTrainers.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnTrainers.FlatAppearance.BorderSize = 0;
-            this.btnTrainers.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnTrainers.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnTrainers.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(155)))), ((int)(((byte)(165)))));
-            this.btnTrainers.Location = new System.Drawing.Point(10, 402);
-            this.btnTrainers.Name = "btnTrainers";
-            this.btnTrainers.Size = new System.Drawing.Size(210, 42);
-            this.btnTrainers.TabIndex = 6;
-            this.btnTrainers.Text = "TRAINERS";
-            this.btnTrainers.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnTrainers.UseVisualStyleBackColor = true;
-            // 
-            // btnFees
-            // 
-            this.btnFees.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnFees.FlatAppearance.BorderSize = 0;
-            this.btnFees.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnFees.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnFees.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(155)))), ((int)(((byte)(165)))));
-            this.btnFees.Location = new System.Drawing.Point(10, 456);
-            this.btnFees.Name = "btnFees";
-            this.btnFees.Size = new System.Drawing.Size(210, 42);
-            this.btnFees.TabIndex = 7;
-            this.btnFees.Text = "FEES";
-            this.btnFees.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnFees.UseVisualStyleBackColor = true;
-            // 
-            // btnEquipment
-            // 
-            this.btnEquipment.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnEquipment.FlatAppearance.BorderSize = 0;
-            this.btnEquipment.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnEquipment.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnEquipment.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(155)))), ((int)(((byte)(165)))));
-            this.btnEquipment.Location = new System.Drawing.Point(10, 510);
-            this.btnEquipment.Name = "btnEquipment";
-            this.btnEquipment.Size = new System.Drawing.Size(210, 42);
-            this.btnEquipment.TabIndex = 8;
-            this.btnEquipment.Text = "EQUIPMENT";
-            this.btnEquipment.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnEquipment.UseVisualStyleBackColor = true;
-            // 
-            // btnAttendance
-            // 
-            this.btnAttendance.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnAttendance.FlatAppearance.BorderSize = 0;
-            this.btnAttendance.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnAttendance.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnAttendance.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(155)))), ((int)(((byte)(165)))));
-            this.btnAttendance.Location = new System.Drawing.Point(10, 564);
-            this.btnAttendance.Name = "btnAttendance";
-            this.btnAttendance.Size = new System.Drawing.Size(210, 42);
-            this.btnAttendance.TabIndex = 9;
-            this.btnAttendance.Text = "ATTENDANCE";
-            this.btnAttendance.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnAttendance.UseVisualStyleBackColor = true;
-            // 
-            // btnClasses
-            // 
-            this.btnClasses.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btnClasses.FlatAppearance.BorderSize = 0;
-            this.btnClasses.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnClasses.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnClasses.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(175)))), ((int)(((byte)(155)))), ((int)(((byte)(165)))));
-            this.btnClasses.Location = new System.Drawing.Point(10, 612);
-            this.btnClasses.Name = "btnClasses";
-            this.btnClasses.Size = new System.Drawing.Size(210, 42);
-            this.btnClasses.TabIndex = 10;
-            this.btnClasses.Text = "CLASSES";
-            this.btnClasses.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.btnClasses.UseVisualStyleBackColor = true;
-            // 
-            // contentPanel
-            // 
-            this.contentPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.contentPanel.Location = new System.Drawing.Point(230, 46);
-            this.contentPanel.Name = "contentPanel";
-            this.contentPanel.Size = new System.Drawing.Size(870, 644);
-            this.contentPanel.TabIndex = 2;
             // 
             // btnClose
             // 
@@ -271,6 +257,71 @@
             this.btnClose.Text = "X";
             this.btnClose.UseVisualStyleBackColor = true;
             this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
+            // 
+            // topBar
+            // 
+            this.topBar.AutoSize = true;
+            this.topBar.Font = new System.Drawing.Font("Impact", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.topBar.ForeColor = System.Drawing.Color.DarkOrange;
+            this.topBar.Location = new System.Drawing.Point(20, 10);
+            this.topBar.Name = "topBar";
+            this.topBar.Size = new System.Drawing.Size(349, 23);
+            this.topBar.TabIndex = 0;
+            this.topBar.Text = " Gym and Fitness Club Management System";
+            this.topBar.Click += new System.EventHandler(this.label1_Click);
+            // 
+            // contentPanel
+            // 
+            this.contentPanel.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.contentPanel.Location = new System.Drawing.Point(230, 46);
+            this.contentPanel.Name = "contentPanel";
+            this.contentPanel.Size = new System.Drawing.Size(870, 644);
+            this.contentPanel.TabIndex = 2;
+            // 
+            // btnMinimize
+            // 
+            this.btnMinimize.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnMinimize.Dock = System.Windows.Forms.DockStyle.Right;
+            this.btnMinimize.FlatAppearance.BorderSize = 0;
+            this.btnMinimize.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnMinimize.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnMinimize.ForeColor = System.Drawing.Color.White;
+            this.btnMinimize.Location = new System.Drawing.Point(732, 0);
+            this.btnMinimize.Name = "btnMinimize";
+            this.btnMinimize.Size = new System.Drawing.Size(46, 46);
+            this.btnMinimize.TabIndex = 2;
+            this.btnMinimize.Text = "—";
+            this.btnMinimize.UseVisualStyleBackColor = true;
+            // 
+            // btnMaximize
+            // 
+            this.btnMaximize.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnMaximize.Dock = System.Windows.Forms.DockStyle.Right;
+            this.btnMaximize.FlatAppearance.BorderSize = 0;
+            this.btnMaximize.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnMaximize.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnMaximize.ForeColor = System.Drawing.Color.White;
+            this.btnMaximize.Location = new System.Drawing.Point(778, 0);
+            this.btnMaximize.Name = "btnMaximize";
+            this.btnMaximize.Size = new System.Drawing.Size(46, 46);
+            this.btnMaximize.TabIndex = 3;
+            this.btnMaximize.Text = "□";
+            this.btnMaximize.UseVisualStyleBackColor = true;
+            // 
+            // btnLogout
+            // 
+            this.btnLogout.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnLogout.Dock = System.Windows.Forms.DockStyle.Right;
+            this.btnLogout.FlatAppearance.BorderSize = 0;
+            this.btnLogout.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnLogout.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnLogout.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(90)))), ((int)(((byte)(90)))));
+            this.btnLogout.Location = new System.Drawing.Point(642, 0);
+            this.btnLogout.Name = "btnLogout";
+            this.btnLogout.Size = new System.Drawing.Size(90, 46);
+            this.btnLogout.TabIndex = 4;
+            this.btnLogout.Text = "LOGOUT";
+            this.btnLogout.UseVisualStyleBackColor = true;
             // 
             // Form1
             // 
@@ -313,6 +364,9 @@
         private System.Windows.Forms.Button btnClasses;
         private System.Windows.Forms.Panel contentPanel;
         private System.Windows.Forms.Button btnClose;
+        private System.Windows.Forms.Button btnMaximize;
+        private System.Windows.Forms.Button btnMinimize;
+        private System.Windows.Forms.Button btnLogout;
     }
 }
 
