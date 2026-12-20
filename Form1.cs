@@ -137,6 +137,11 @@ namespace Gym_and_Fitness_Club_Management_System_1
         {
             Application.Exit();
         }
+
+        private void contentPanel_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 
 }
