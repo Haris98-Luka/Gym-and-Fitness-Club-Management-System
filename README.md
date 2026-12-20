@@ -22,7 +22,13 @@ The **Gym & Fitness Club Management System** is a desktop application developed 
 It provides a centralized system for managing gym members, trainers, membership plans, fee records, attendance, equipment, and fitness classes.
 
 Built using **C# Windows Forms** with **Microsoft SQL Server**, the application combines an interactive graphical interface with a relational database to make gym administration more efficient and organized.
+## 📸 Screenshots
 
+### Login Page
+![Login Page](login.png)
+
+### Dashboard
+![Dashboard](dashboard.png)
 ## ✨ Key Features
 
 - **Login System** – Secure entry point to the application.
