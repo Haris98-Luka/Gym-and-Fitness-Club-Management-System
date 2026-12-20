@@ -32,6 +32,9 @@
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+  </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
     <Reference Include="System.Core" />
@@ -138,6 +141,7 @@
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
+    <Content Include="app.ico" />
     <Content Include="GymDB.sql" />
     <Content Include="Images\goku.jpg" />
     <Content Include="Images\Red Shadow Anime Warrior.png" />

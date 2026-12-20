@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Reflection;
 
 namespace Gym_and_Fitness_Club_Management_System_1
 {
@@ -15,6 +16,16 @@ namespace Gym_and_Fitness_Club_Management_System_1
         public Form1()
         {
             InitializeComponent();
+            // the gym photo behind every page
+            gymPhoto = contentPanel.BackgroundImage;
+            contentPanel.Resize += (s, e) => UpdateBackground();
+            UpdateBackground();
+
+            // less flicker when the window is resized
+            DoubleBuffered = true;
+            typeof(Panel).InvokeMember("DoubleBuffered",
+                BindingFlags.SetProperty | BindingFlags.Instance | BindingFlags.NonPublic,
+                null, contentPanel, new object[] { true });
             btnMinimize.Click += (s, e) => WindowState = FormWindowState.Minimized;
             btnMaximize.Click += (s, e) => ToggleMaximize();
             btnLogout.Click += (s, e) => Application.Restart();   // closes the app and opens the login screen again
@@ -61,6 +72,28 @@ namespace Gym_and_Fitness_Club_Management_System_1
             clicked.BackColor = Color.FromArgb(225, 20, 20);
             clicked.ForeColor = Color.White;
             activeButton = clicked;
+        }
+        private Image gymPhoto;    // the original picture
+
+        // makes the photo cover the whole panel without stretching it
+        private void UpdateBackground()
+        {
+            if (gymPhoto == null || contentPanel.Width < 10 || contentPanel.Height < 10) return;
+
+            float scale = Math.Max((float)contentPanel.Width / gymPhoto.Width, (float)contentPanel.Height / gymPhoto.Height);
+            float w = gymPhoto.Width * scale, h = gymPhoto.Height * scale;
+
+            Bitmap bmp = new Bitmap(contentPanel.Width, contentPanel.Height);
+            using (Graphics g = Graphics.FromImage(bmp))
+            {
+                g.InterpolationMode = System.Drawing.Drawing2D.InterpolationMode.HighQualityBicubic;
+                g.DrawImage(gymPhoto, (contentPanel.Width - w) / 2f, (contentPanel.Height - h) / 2f, w, h);
+            }
+
+            Image old = contentPanel.BackgroundImage;
+            contentPanel.BackgroundImageLayout = ImageLayout.None;
+            contentPanel.BackgroundImage = bmp;
+            if (old != null && old != gymPhoto) old.Dispose();   // free the previous size
         }
         private void ToggleMaximize()
         {

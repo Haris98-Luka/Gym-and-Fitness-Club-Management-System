@@ -164,7 +164,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(12)))), ((int)(((byte)(8)))), ((int)(((byte)(14)))));
+            this.BackColor = System.Drawing.Color.Transparent;
             this.Controls.Add(this.dgvMembers);
             this.Controls.Add(this.btnDelete);
             this.Controls.Add(this.btnRefresh);
