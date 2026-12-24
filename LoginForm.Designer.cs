@@ -187,7 +187,7 @@
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(168, 15);
             this.label6.TabIndex = 22;
-            this.label6.Text = " login hint:  MHN  /  admin123";
+            this.label6.Text = "";
             // 
             // lblMsg
             // 

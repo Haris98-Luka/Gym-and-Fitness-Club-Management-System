@@ -1,4 +1,4 @@
-/* =====================================================================
+﻿/* =====================================================================
    GYM AND FITNESS CLUB MANAGEMENT SYSTEM - DATABASE SCRIPT (SQL Server)
 
    Tables: MembershipPlans, Trainers, Members, Fees, Equipment, Attendance, GymClasses
@@ -28,6 +28,16 @@ GO
    IDENTITY     = the id is generated automatically (1, 2, 3 ...)
    FOREIGN KEY  = connects a table to another table
    --------------------------------------------------------------------- */
+
+-- Login users (the app creates this table and the first user by itself)
+CREATE TABLE Users (
+    UserId          INT IDENTITY(1,1) PRIMARY KEY,
+    UserName        VARCHAR(50)   NOT NULL UNIQUE,
+    PasswordSalt    VARCHAR(50)   NOT NULL,
+    PasswordHash    VARCHAR(100)  NOT NULL,
+    AnswerSalt      VARCHAR(50)   NULL,
+    AnswerHash      VARCHAR(100)  NULL
+);
 
 CREATE TABLE MembershipPlans (
     PlanId          INT IDENTITY(1,1) PRIMARY KEY,

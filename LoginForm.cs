@@ -42,6 +42,18 @@ namespace Gym_and_Fitness_Club_Management_System_1
             lblClose.Click += lblClose_Click;
             AcceptButton = btnLogin;    // the Enter key also logs in
 
+            LinkLabel lnkForgot = new LinkLabel();
+            lnkForgot.Text = "Forgot Password?";
+            lnkForgot.SetBounds(518, 485, 370, 22);
+            lnkForgot.TextAlign = ContentAlignment.MiddleCenter;
+            lnkForgot.LinkColor = Color.FromArgb(255, 200, 70);
+            lnkForgot.BackColor = Color.Transparent;
+            lnkForgot.LinkClicked += (s, e) =>
+            {
+                using (ForgotForm form = new ForgotForm()) form.ShowDialog(this);
+            };
+            pnlCard.Controls.Add(lnkForgot);
+
             SendMessage(txtUser.Handle, 0x1501, 1, "Enter username");
             SendMessage(txtPass.Handle, 0x1501, 1, "Enter password");
             FillPicture();
@@ -81,7 +93,19 @@ namespace Gym_and_Fitness_Club_Management_System_1
         {
             if (vanishing) return;
 
-            if (txtUser.Text.Trim().ToLower() == "haris naeem" && txtPass.Text == "haris@123")
+            bool ok;
+            try
+            {
+                ok = Auth.CheckLogin(txtUser.Text.Trim().ToLower(), txtPass.Text);
+            }
+            catch (Exception ex)
+            {
+                lblMsg.Text = "Database error!";
+                MessageBox.Show("Database error:\n\n" + ex.Message);
+                return;
+            }
+
+            if (ok)
             {
                 lblMsg.Text = "";
                 StartVanish();
